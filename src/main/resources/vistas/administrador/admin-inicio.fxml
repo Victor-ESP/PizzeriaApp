@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox prefHeight="362.0" prefWidth="455.0" stylesheets="@../../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+    <children>
+        <HBox prefHeight="82.0" prefWidth="451.0">
+            <children>
+                <VBox prefHeight="79.0" prefWidth="280.0">
+                    <children>
+                        <Label text="Bienvenido, propietario">
+                            <VBox.margin>
+                                <Insets left="16.0" top="34.0" />
+                            </VBox.margin>
+                        </Label>
+                        <Label text="Gestiona tu pizzería desde aquí">
+                            <VBox.margin>
+                                <Insets left="16.0" />
+                            </VBox.margin>
+                        </Label>
+                    </children>
+                </VBox>
+                <ImageView fitHeight="76.0" fitWidth="133.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@../../imagenes/casita.png" />
+                    </image>
+               <HBox.margin>
+                  <Insets top="13.0" />
+               </HBox.margin>
+                </ImageView>
+            </children>
+        </HBox>
+        <HBox prefHeight="100.0" prefWidth="200.0">
+            <children>
+                <VBox prefHeight="200.0" prefWidth="100.0">
+                    <children>
+                        <ImageView fitHeight="60.0" fitWidth="60.0" pickOnBounds="true" preserveRatio="true">
+                            <image>
+                                <Image url="@../../imagenes/recortePizza.png" />
+                            </image>
+                            <VBox.margin>
+                                <Insets left="19.0" />
+                            </VBox.margin>
+                        </ImageView>
+                        <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="200.0" prefWidth="100.0" text="Sin datos" textAlignment="CENTER" />
+                        <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="200.0" prefWidth="100.0" text="Pizzas" textAlignment="CENTER" />
+                    </children>
+                    <HBox.margin>
+                        <Insets left="24.0" />
+                    </HBox.margin>
+                </VBox>
+                <VBox prefHeight="200.0" prefWidth="100.0">
+                    <children>
+                        <ImageView fitHeight="60.0" fitWidth="60.0" pickOnBounds="true" preserveRatio="true">
+                            <image>
+                                <Image url="@../../imagenes/sociedad.png" />
+                            </image>
+                            <VBox.margin>
+                                <Insets left="19.0" />
+                            </VBox.margin>
+                        </ImageView>
+                        <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="200.0" prefWidth="100.0" text="Sin datos" textAlignment="CENTER">
+                     <VBox.margin>
+                        <Insets top="9.0" />
+                     </VBox.margin></Label>
+                        <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="200.0" prefWidth="100.0" text="Clientes" textAlignment="CENTER" />
+                    </children>
+                </VBox>
+                <VBox prefHeight="200.0" prefWidth="100.0">
+                    <children>
+                        <ImageView fitHeight="60.0" fitWidth="60.0" pickOnBounds="true" preserveRatio="true">
+                            <image>
+                                <Image url="@../../imagenes/carrito.png" />
+                            </image>
+                            <VBox.margin>
+                                <Insets left="18.0" />
+                            </VBox.margin>
+                        </ImageView>
+                        <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="200.0" prefWidth="100.0" text="Sin datos" textAlignment="CENTER">
+                     <VBox.margin>
+                        <Insets top="4.0" />
+                     </VBox.margin></Label>
+                        <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="200.0" prefWidth="100.0" text="Pedidos" textAlignment="CENTER" />
+                    </children>
+                </VBox>
+                <VBox prefHeight="200.0" prefWidth="100.0">
+                    <children>
+                        <ImageView fitHeight="60.0" fitWidth="60.0" pickOnBounds="true" preserveRatio="true">
+                            <image>
+                                <Image url="@../../imagenes/dinero.png" />
+                            </image>
+                            <VBox.margin>
+                                <Insets left="20.0" />
+                            </VBox.margin>
+                        </ImageView>
+                        <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="200.0" prefWidth="100.0" text="Sin datos" textAlignment="CENTER">
+                     <VBox.margin>
+                        <Insets top="5.0" />
+                     </VBox.margin></Label>
+                        <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="200.0" prefWidth="100.0" text="Disponible" textAlignment="CENTER" />
+                    </children>
+                </VBox>
+            </children>
+        </HBox>
+        <HBox prefHeight="100.0" prefWidth="200.0">
+            <children>
+                <ImageView fitHeight="173.0" fitWidth="455.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@../../imagenes/img.png" />
+                    </image>
+                    <HBox.margin>
+                        <Insets bottom="-6.0" top="10.0" />
+                    </HBox.margin>
+                </ImageView>
+            </children>
+        </HBox>
+    </children>
+</VBox>

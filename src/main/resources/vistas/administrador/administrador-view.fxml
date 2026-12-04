@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" onMouseClicked="#cerrarDrawer" prefHeight="400.0" prefWidth="600.0" styleClass="panel-fondo" stylesheets="@../../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="pizzeriagatuna.administrador.AdministradorController">
+   <children>
+      <BorderPane prefHeight="393.0" prefWidth="603.0">
+         <top>
+            <HBox maxHeight="20.0" prefHeight="20.0" prefWidth="600.0" styleClass="header-titulo" BorderPane.alignment="CENTER">
+               <children>
+                  <Button mnemonicParsing="false" onAction="#mostrarDrawer" prefHeight="36.0" prefWidth="103.0" styleClass="button-secundario" text="☰ Menú">
+                     <HBox.margin>
+                        <Insets top="17.0" />
+                     </HBox.margin></Button>
+                  <Button mnemonicParsing="false" onAction="#perfil" prefHeight="11.0" styleClass="button-secundario" text="Ajustes" wrapText="true">
+                     <HBox.margin>
+                        <Insets left="410.0" top="17.0" />
+                     </HBox.margin>
+                  </Button>
+               </children>
+            </HBox>
+         </top>
+         <center>
+            <StackPane fx:id="contenedorContenido" onMouseClicked="#cerrarDrawer" prefHeight="307.0" prefWidth="454.0" BorderPane.alignment="CENTER">
+               <padding>
+                  <Insets bottom="5.0" />
+               </padding>
+               <children>
+                  <VBox prefHeight="375.0" prefWidth="445.0" stylesheets="@../../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+                     <children>
+                        <HBox prefHeight="100.0" prefWidth="200.0">
+                           <children>
+                              <VBox prefHeight="50.0" prefWidth="280.0">
+                                 <children>
+                                    <Label text="Bienvenido, propietario">
+                                       <VBox.margin>
+                                          <Insets left="16.0" top="34.0" />
+                                       </VBox.margin>
+                                    </Label>
+                                    <Label text="Gestiona tu pizzería desde aquí">
+                                       <VBox.margin>
+                                          <Insets left="16.0" />
+                                       </VBox.margin>
+                                    </Label>
+                                 </children>
+                              </VBox>
+                              <ImageView fitHeight="76.0" fitWidth="133.0" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../../imagenes/casita.png" />
+                                 </image>
+                                 <HBox.margin>
+                                    <Insets top="13.0" />
+                                 </HBox.margin>
+                              </ImageView>
+                           </children>
+                        </HBox>
+                        <HBox prefHeight="100.0" prefWidth="200.0">
+                           <children>
+                              <VBox prefHeight="200.0" prefWidth="100.0">
+                                 <children>
+                                    <ImageView fitHeight="60.0" fitWidth="60.0" pickOnBounds="true" preserveRatio="true">
+                                       <image>
+                                          <Image url="@../../imagenes/recortePizza.png" />
+                                       </image>
+                                       <VBox.margin>
+                                          <Insets left="19.0" />
+                                       </VBox.margin>
+                                    </ImageView>
+                                    <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="200.0" prefWidth="100.0" text="Sin datos" textAlignment="CENTER" />
+                                    <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="200.0" prefWidth="100.0" text="Pizzas" textAlignment="CENTER" />
+                                 </children>
+                                 <HBox.margin>
+                                    <Insets left="24.0" />
+                                 </HBox.margin>
+                              </VBox>
+                              <VBox prefHeight="200.0" prefWidth="100.0">
+                                 <children>
+                                    <ImageView fitHeight="60.0" fitWidth="60.0" pickOnBounds="true" preserveRatio="true">
+                                       <image>
+                                          <Image url="@../../imagenes/sociedad.png" />
+                                       </image>
+                                       <VBox.margin>
+                                          <Insets left="19.0" />
+                                       </VBox.margin>
+                                    </ImageView>
+                                    <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="200.0" prefWidth="100.0" text="Sin datos" textAlignment="CENTER">
+                                       <VBox.margin>
+                                          <Insets top="9.0" />
+                                       </VBox.margin></Label>
+                                    <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="200.0" prefWidth="100.0" text="Clientes" textAlignment="CENTER" />
+                                 </children>
+                              </VBox>
+                              <VBox prefHeight="200.0" prefWidth="100.0">
+                                 <children>
+                                    <ImageView fitHeight="60.0" fitWidth="60.0" pickOnBounds="true" preserveRatio="true">
+                                       <image>
+                                          <Image url="@../../imagenes/carrito.png" />
+                                       </image>
+                                       <VBox.margin>
+                                          <Insets left="18.0" />
+                                       </VBox.margin>
+                                    </ImageView>
+                                    <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="200.0" prefWidth="100.0" text="Sin datos" textAlignment="CENTER">
+                                       <VBox.margin>
+                                          <Insets top="3.0" />
+                                       </VBox.margin></Label>
+                                    <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="200.0" prefWidth="100.0" text="Pedidos" textAlignment="CENTER" />
+                                 </children>
+                              </VBox>
+                              <VBox prefHeight="200.0" prefWidth="100.0">
+                                 <children>
+                                    <ImageView fitHeight="60.0" fitWidth="60.0" pickOnBounds="true" preserveRatio="true">
+                                       <image>
+                                          <Image url="@../../imagenes/dinero.png" />
+                                       </image>
+                                       <VBox.margin>
+                                          <Insets left="20.0" />
+                                       </VBox.margin>
+                                    </ImageView>
+                                    <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="200.0" prefWidth="100.0" text="Sin datos" textAlignment="CENTER">
+                                       <VBox.margin>
+                                          <Insets top="5.0" />
+                                       </VBox.margin></Label>
+                                    <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="200.0" prefWidth="100.0" text="Disponible" textAlignment="CENTER" />
+                                 </children>
+                              </VBox>
+                           </children>
+                        </HBox>
+                        <HBox prefHeight="100.0" prefWidth="200.0">
+                           <children>
+                              <ImageView fitHeight="169.0" fitWidth="451.0" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../../imagenes/img.png" />
+                                 </image>
+                                 <HBox.margin>
+                                    <Insets bottom="-6.0" top="10.0" />
+                                 </HBox.margin>
+                              </ImageView>
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+
+               </children>
+            </StackPane>
+         </center>
+         <left>
+            <VBox fx:id="drawer" prefHeight="78.0" prefWidth="150.0" styleClass="vBox" BorderPane.alignment="CENTER">
+               <children>
+                  <ImageView fitHeight="101.0" fitWidth="145.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../imagenes/piza.png" />
+                     </image>
+                  </ImageView>
+                  <Button fx:id="inicio" mnemonicParsing="false" onAction="#mostrarInicio" styleClass="button-administrador" text="Inicio">
+                     <VBox.margin>
+                        <Insets bottom="5.0" />
+                     </VBox.margin>
+                  </Button>
+                  <Button fx:id="segundo" mnemonicParsing="false" onAction="#mostrarPizza" styleClass="button-administrador" text="Pizzas">
+                     <VBox.margin>
+                        <Insets bottom="5.0" />
+                     </VBox.margin>
+                  </Button>
+                  <Button fx:id="tercero" mnemonicParsing="false" onAction="#mostrarClientes" styleClass="button-administrador" text="Clientes">
+                     <VBox.margin>
+                        <Insets bottom="5.0" />
+                     </VBox.margin>
+                  </Button>
+                  <Button fx:id="cuarto" mnemonicParsing="false" onAction="#mostrarClientesTop" styleClass="button-administrador" text="Top clientes">
+                     <VBox.margin>
+                        <Insets bottom="5.0" />
+                     </VBox.margin>
+                  </Button>
+                  <Button fx:id="quinto" mnemonicParsing="false" onAction="#mostrarPedidos" styleClass="button-administrador" text="Pedidos">
+                     <VBox.margin>
+                        <Insets bottom="5.0" />
+                     </VBox.margin>
+                  </Button>
+                  <Button fx:id="sexto" mnemonicParsing="false" onAction="#cerrarSesion" styleClass="button-administrador" text="Cerrar sesión">
+                     <VBox.margin>
+                        <Insets bottom="5.0" />
+                     </VBox.margin>
+                  </Button>
+               </children>
+            </VBox>
+         </left>
+      </BorderPane>
+   </children>
+</StackPane>

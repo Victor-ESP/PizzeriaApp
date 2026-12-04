@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane fx:id="anchorPane" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="pizzeriagatuna.administrador.AdministradorPerfilController">
+   <children>
+      <HBox prefHeight="375.0" prefWidth="445.0" styleClass="panel-fondo" stylesheets="@../../css/estilos.css">
+         <children>
+            <VBox prefHeight="269.0" prefWidth="383.0">
+               <children>
+                  <HBox prefHeight="37.0" prefWidth="383.0">
+                     <children>
+                        <Label text="Nombre y apellidos:" />
+                        <TextField>
+                           <HBox.margin>
+                              <Insets left="24.0" />
+                           </HBox.margin>
+                        </TextField>
+                     </children>
+                     <VBox.margin>
+                        <Insets bottom="10.0" />
+                     </VBox.margin>
+                  </HBox>
+                  <HBox prefHeight="36.0" prefWidth="383.0">
+                       <children>
+                           <Label text="Nombre de usuario:" />
+                           <TextField>
+                           <HBox.margin>
+                              <Insets left="26.0" />
+                           </HBox.margin>
+                        </TextField>
+                       </children>
+                     <VBox.margin>
+                        <Insets bottom="10.0" />
+                     </VBox.margin>
+                  </HBox>
+                  <HBox prefHeight="36.0" prefWidth="363.0">
+                     <children>
+                        <Label text="Correo electrónico:" />
+                        <TextField>
+                           <HBox.margin>
+                              <Insets left="33.0" />
+                           </HBox.margin>
+                        </TextField>
+                     </children>
+                     <VBox.margin>
+                        <Insets bottom="10.0" />
+                     </VBox.margin>
+                  </HBox>
+                  <HBox prefHeight="50.0" prefWidth="363.0">
+                     <children>
+                        <Label text="Contraseña:" />
+                        <TextField>
+                           <HBox.margin>
+                              <Insets left="93.0" />
+                           </HBox.margin>
+                        </TextField>
+                     </children>
+                     <VBox.margin>
+                        <Insets bottom="10.0" />
+                     </VBox.margin>
+                  </HBox>
+                  <HBox prefHeight="36.0" prefWidth="345.0">
+                     <VBox.margin>
+                        <Insets left="10.0" />
+                     </VBox.margin>
+                     <children>
+                        <Button mnemonicParsing="false" prefHeight="36.0" prefWidth="266.0" text="Guardar datos nuevos">
+                           <HBox.margin>
+                              <Insets right="10.0" />
+                           </HBox.margin>
+                        </Button>
+                        <Button mnemonicParsing="false" onAction="#volver" text="Volver" />
+                     </children>
+                  </HBox>
+                  <ImageView fitHeight="99.0" fitWidth="356.0" pickOnBounds="true" preserveRatio="true">
+                     <VBox.margin>
+                        <Insets left="14.0" top="11.0" />
+                     </VBox.margin>
+                     <image>
+                        <Image url="@../../imagenes/bajo.png" />
+                     </image>
+                  </ImageView>
+               </children>
+               <HBox.margin>
+                  <Insets bottom="7.0" left="25.0" right="38.0" top="31.0" />
+               </HBox.margin>
+            </VBox>
+         </children>
+      </HBox>
+   </children>
+</AnchorPane>

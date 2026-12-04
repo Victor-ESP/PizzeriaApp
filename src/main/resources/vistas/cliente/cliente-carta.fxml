@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane fx:id="anchorPane" prefHeight="375.0" prefWidth="445.0" stylesheets="@../../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="pizzeriagatuna.cliente.ClientesCarta">
+    <children>
+        <VBox prefHeight="375.0" prefWidth="445.0">
+            <children>
+                <HBox prefHeight="50.0" prefWidth="445.0">
+                    <children>
+                        <ImageView fitHeight="46.0" fitWidth="50.0" pickOnBounds="true" preserveRatio="true">
+                            <image>
+                                <Image url="@../../imagenes/carta.png" />
+                            </image>
+                            <HBox.margin>
+                                <Insets left="19.0" />
+                            </HBox.margin>
+                        </ImageView>
+                        <Label text="Nuestra carta">
+                     <HBox.margin>
+                        <Insets top="9.0" />
+                     </HBox.margin></Label>
+                  <Button mnemonicParsing="false" onAction="#irAlCarrito" styleClass="button-secundario" text="Carrito">
+                     <HBox.margin>
+                        <Insets left="172.0" top="6.0" />
+                     </HBox.margin></Button>
+                    </children>
+                    <VBox.margin>
+                        <Insets top="21.0" />
+                    </VBox.margin>
+                </HBox>
+            <ScrollPane fitToWidth="true" hbarPolicy="NEVER" prefHeight="306.0" prefWidth="446.0">
+               <content>
+                  <TilePane fx:id="tilePane" hgap="5.0" prefColumns="3" prefHeight="305.0" prefRows="1" prefWidth="445.0" vgap="15.0">
+                     <padding>
+                        <Insets left="10.0" />
+                     </padding></TilePane>
+               </content></ScrollPane>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

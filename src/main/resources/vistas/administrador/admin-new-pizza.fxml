@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox prefHeight="375.0" prefWidth="445.0" stylesheets="@../../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="pizzeriagatuna.administrador.AdminNewPizzaController">
+   <children>
+      <HBox prefWidth="250.0">
+         <children>
+            <Label text="Nombre:">
+               <HBox.margin>
+                  <Insets right="10.0" />
+               </HBox.margin>
+            </Label>
+            <TextField>
+               <HBox.margin>
+                  <Insets left="29.0" />
+               </HBox.margin></TextField>
+         </children>
+         <VBox.margin>
+            <Insets left="50.0" right="46.0" top="106.0" />
+         </VBox.margin>
+      </HBox>
+      <HBox prefHeight="38.0" prefWidth="353.0">
+         <children>
+            <Label text="Descripción:">
+               <HBox.margin>
+                  <Insets right="10.0" />
+               </HBox.margin>
+            </Label>
+            <TextField>
+               <HBox.margin>
+                  <Insets left="1.0" />
+               </HBox.margin></TextField>
+         </children>
+         <VBox.margin>
+            <Insets left="50.0" right="46.0" top="10.0" />
+         </VBox.margin>
+      </HBox>
+      <HBox prefHeight="28.0" prefWidth="232.0">
+         <children>
+            <Label text="Precio:">
+               <HBox.margin>
+                  <Insets right="10.0" top="10.0" />
+               </HBox.margin>
+            </Label>
+            <TextField>
+               <HBox.margin>
+                  <Insets left="46.0" />
+               </HBox.margin></TextField>
+         </children>
+         <VBox.margin>
+            <Insets left="50.0" right="46.0" top="10.0" />
+         </VBox.margin>
+      </HBox>
+      <VBox prefHeight="32.0" prefWidth="143.0">
+         <children>
+            <Button mnemonicParsing="false" prefHeight="36.0" prefWidth="134.0" text="Elegir imagen">
+               <VBox.margin>
+                  <Insets left="-11.0" />
+               </VBox.margin></Button>
+         </children>
+         <VBox.margin>
+            <Insets left="158.0" right="143.0" top="10.0" />
+         </VBox.margin>
+      </VBox>
+   </children>
+</VBox>

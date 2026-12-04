@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox prefHeight="360.0" prefWidth="445.0" stylesheets="@../../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="pizzeriagatuna.administrador.AdminClientesTopController">
+   <children>
+      <HBox prefHeight="78.0" prefWidth="446.0">
+         <children>
+            <ImageView fitHeight="66.0" fitWidth="115.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../imagenes/trof.png" />
+               </image>
+               <HBox.margin>
+                  <Insets top="7.0" />
+               </HBox.margin></ImageView>
+            <Label styleClass="label-titulo" text="Clientes que más compran">
+               <HBox.margin>
+                  <Insets left="-17.0" top="25.0" />
+               </HBox.margin>
+            </Label>
+         </children>
+      </HBox>
+      <TableView prefHeight="246.0" prefWidth="348.0">
+        <columns>
+          <TableColumn prefWidth="247.79999655485153" text="Cliente" />
+          <TableColumn prefWidth="169.59999694824216" text="Nº de pedidos" />
+        </columns>
+         <VBox.margin>
+            <Insets left="15.0" right="12.0" top="10.0" />
+         </VBox.margin>
+      </TableView>
+   </children>
+</VBox>

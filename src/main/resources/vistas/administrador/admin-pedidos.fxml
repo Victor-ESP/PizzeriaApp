@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="445.0" stylesheets="@../../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <HBox prefHeight="88.0" prefWidth="446.0">
+         <children>
+            <ImageView fitHeight="56.0" fitWidth="74.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../imagenes/carrito.png" />
+               </image>
+               <HBox.margin>
+                  <Insets left="18.0" top="15.0" />
+               </HBox.margin>
+            </ImageView>
+            <Label styleClass="label-titulo" text="Pedidos">
+               <HBox.margin>
+                  <Insets left="3.0" top="32.0" />
+               </HBox.margin>
+            </Label>
+         </children></HBox>
+      <TableView prefHeight="225.0" prefWidth="418.0">
+        <columns>
+          <TableColumn prefWidth="85.0" text="Cliente" />
+          <TableColumn text="Fecha" />
+            <TableColumn prefWidth="92.0" text="Pizzas" />
+            <TableColumn prefWidth="90.0" text="Estado" />
+            <TableColumn prefWidth="83.0" text="Acciones" />
+        </columns>
+         <VBox.margin>
+            <Insets left="7.0" right="7.0" />
+         </VBox.margin>
+      </TableView>
+   </children>
+</VBox>

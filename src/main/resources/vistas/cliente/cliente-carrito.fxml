@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox prefHeight="300.0" prefWidth="400.0" stylesheets="@../../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="pizzeriagatuna.cliente.CarritoServicio">
+   <children>
+      <ScrollPane hbarPolicy="NEVER">
+         <content>
+            <ListView fx:id="listaCarrito" editable="true" prefHeight="200.0" prefWidth="400.0" />
+         </content>
+      </ScrollPane>
+      <Label fx:id="lblTotal" alignment="CENTER" contentDisplay="CENTER" prefHeight="23.0" prefWidth="128.0" text="Label" textAlignment="CENTER" wrapText="true">
+         <VBox.margin>
+            <Insets left="131.0" />
+         </VBox.margin></Label>
+      <Button mnemonicParsing="false" text="Confirmar pedido" wrapText="true">
+         <VBox.margin>
+            <Insets left="120.0" top="31.0" />
+         </VBox.margin>
+      </Button>
+   </children>
+</VBox>

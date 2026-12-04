@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" styleClass="panel-fondo" stylesheets="@../../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="pizzeriagatuna.HelloController">
+   <children>
+      <HBox prefHeight="400.0" prefWidth="600.0">
+         <children>
+            <ImageView fitHeight="400.0" fitWidth="275.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../imagenes/inicio.png" />
+               </image>
+            </ImageView>
+            <VBox prefHeight="439.0" prefWidth="346.0" stylesheets="@../../css/estilos.css">
+               <children>
+                  <ImageView fitHeight="111.0" fitWidth="150.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../imagenes/pizza.png" />
+                     </image>
+                     <VBox.margin>
+                        <Insets left="111.0" />
+                     </VBox.margin>
+                  </ImageView>
+                  <Label styleClass="label-titulo" text="Iniciar sesión" textAlignment="CENTER">
+                     <font>
+                        <Font name="System Bold" size="25.0" />
+                     </font>
+                     <VBox.margin>
+                        <Insets bottom="10.0" left="100.0" />
+                     </VBox.margin>
+                  </Label>
+                  <TextField prefHeight="26.0" prefWidth="417.0" promptText="Usuario" styleClass="text-field">
+                     <VBox.margin>
+                        <Insets bottom="10.0" left="100.0" right="100.0" />
+                     </VBox.margin>
+                  </TextField>
+                  <PasswordField promptText="Contraseña" styleClass="password-field">
+                     <VBox.margin>
+                        <Insets bottom="10.0" left="100.0" right="100.0" />
+                     </VBox.margin>
+                  </PasswordField>
+                  <Button mnemonicParsing="false" prefHeight="18.0" prefWidth="250.0" text="Entrar">
+                     <VBox.margin>
+                        <Insets bottom="10.0" left="49.0" />
+                     </VBox.margin>
+                  </Button>
+                  <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="19.0" prefWidth="305.0" text="------- ¿No tienes cuenta? -------" textAlignment="CENTER">
+                     <VBox.margin>
+                        <Insets bottom="10.0" left="20.0" right="20.0" />
+                     </VBox.margin>
+                  </Label>
+                  <Button mnemonicParsing="false" onAction="#registrarse" prefWidth="125.0" styleClass="button-secundario" text="Registrarse">
+                     <VBox.margin>
+                        <Insets bottom="10.0" left="109.0" />
+                     </VBox.margin>
+                  </Button>
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+   </children>
+</AnchorPane>

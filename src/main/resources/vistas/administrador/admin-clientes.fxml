@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="360.0" prefWidth="445.0" stylesheets="@../../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <HBox prefHeight="86.0" prefWidth="446.0">
+         <children>
+            <ImageView fitHeight="73.0" fitWidth="124.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../imagenes/sociedad.png" />
+               </image>
+               <HBox.margin>
+                  <Insets top="1.0" />
+               </HBox.margin>
+            </ImageView>
+            <Label styleClass="label-titulo" text="Listado de clientes">
+               <HBox.margin>
+                  <Insets top="27.0" />
+               </HBox.margin>
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets></Label>
+         </children></HBox>
+      <TextField promptText="Buscar clientes...">
+         <VBox.margin>
+            <Insets left="10.0" right="10.0" />
+         </VBox.margin></TextField>
+      <TableView prefHeight="200.0" prefWidth="200.0">
+        <columns>
+          <TableColumn prefWidth="82.00000131130219" text="Nombre" />
+          <TableColumn prefWidth="110.20001983642578" text="Usuario" />
+            <TableColumn prefWidth="141.8000030517578" text="Correo" />
+            <TableColumn prefWidth="90.0" text="Acciones" />
+        </columns>
+         <VBox.margin>
+            <Insets left="10.0" right="10.0" top="17.0" />
+         </VBox.margin>
+      </TableView>
+   </children>
+</VBox>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="TOP_CENTER" maxHeight="240.0" maxWidth="130.0" prefHeight="240.0" prefWidth="130.0" spacing="8" styleClass="pizza-card" stylesheets="@../../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="pizzeriagatuna.cliente.PizzaCardController">
+
+    <padding>
+        <Insets bottom="9.0" left="9.0" right="9.0" top="9.0" />
+    </padding>
+
+    <ImageView fx:id="imgPizza" fitHeight="123.0" fitWidth="105.0" preserveRatio="false" styleClass="pizza-card-imagen" />
+
+    <Label fx:id="lblNombre" maxWidth="Infinity" styleClass="pizza-card-nombre" text="Margherita" wrapText="true" />
+
+    <Label fx:id="lblPrecio" styleClass="pizza-card-precio" text="9.50 €" />
+
+    <Button fx:id="btnAnadir" maxWidth="Infinity" onAction="#onAnadirCarrito" styleClass="pizza-card-boton" text="Añadir al carrito" />
+</VBox>
