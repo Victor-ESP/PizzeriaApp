@@ -6,7 +6,7 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" styleClass="panel-fondo" stylesheets="@../../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="pizzeriagatuna.HelloController">
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" styleClass="panel-fondo" stylesheets="@../../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="pizzeriagatuna.comun.HelloController">
    <children>
       <HBox prefHeight="400.0" prefWidth="600.0">
          <children>
@@ -33,17 +33,17 @@
                         <Insets bottom="10.0" left="100.0" />
                      </VBox.margin>
                   </Label>
-                  <TextField prefHeight="26.0" prefWidth="417.0" promptText="Usuario" styleClass="text-field">
+                  <TextField fx:id="usuario" prefHeight="26.0" prefWidth="417.0" promptText="Usuario o email" styleClass="text-field">
                      <VBox.margin>
                         <Insets bottom="10.0" left="100.0" right="100.0" />
                      </VBox.margin>
                   </TextField>
-                  <PasswordField promptText="Contraseña" styleClass="password-field">
+                  <PasswordField fx:id="contrasena" promptText="Contraseña" styleClass="password-field">
                      <VBox.margin>
                         <Insets bottom="10.0" left="100.0" right="100.0" />
                      </VBox.margin>
                   </PasswordField>
-                  <Button mnemonicParsing="false" prefHeight="18.0" prefWidth="250.0" text="Entrar">
+                  <Button mnemonicParsing="false" defaultButton="true" onAction="#logIn" prefHeight="18.0" prefWidth="250.0" text="Entrar">
                      <VBox.margin>
                         <Insets bottom="10.0" left="49.0" />
                      </VBox.margin>

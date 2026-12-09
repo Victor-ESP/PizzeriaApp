@@ -6,9 +6,7 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<AnchorPane prefHeight="400.0" prefWidth="600.0" stylesheets="@../../css/estilos.css"
-            xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1"
-            fx:controller="pizzeriagatuna.comun.RegistroController">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" stylesheets="@../../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="pizzeriagatuna.comun.RegistroController">
    <children>
       <HBox prefHeight="400.0" prefWidth="600.0">
          <children>
@@ -25,31 +23,31 @@
                      <VBox.margin>
                         <Insets bottom="5.0" left="50.0" />
                      </VBox.margin></Label>
-                  <TextField promptText="Nombre y apellidos">
+                  <TextField fx:id="txtNombre" promptText="Nombre y apellidos">
                      <VBox.margin>
                         <Insets bottom="10.0" left="30.0" right="30.0" />
                      </VBox.margin></TextField>
-                  <TextField promptText="Usuario">
+                  <TextField fx:id="txtUsuario" promptText="Usuario">
                      <VBox.margin>
                         <Insets bottom="10.0" left="30.0" right="30.0" />
                      </VBox.margin>
                   </TextField>
-                  <TextField promptText="Correo electrónico">
+                  <TextField fx:id="txtEmail" promptText="Correo electrónico">
                      <VBox.margin>
                         <Insets bottom="10.0" left="30.0" right="30.0" />
                      </VBox.margin>
                   </TextField>
-                  <PasswordField promptText="Contraseña">
+                  <PasswordField fx:id="txtContrasena" promptText="Contraseña">
                      <VBox.margin>
                         <Insets bottom="10.0" left="30.0" right="30.0" />
                      </VBox.margin>
                   </PasswordField>
-                  <PasswordField promptText="Confirmar contraseña">
+                  <PasswordField fx:id="txtConfirmacion" promptText="Confirmar contraseña">
                      <VBox.margin>
                         <Insets bottom="10.0" left="30.0" right="30.0" />
                      </VBox.margin>
                   </PasswordField>
-                  <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="342.0" text="Registrarse">
+                  <Button mnemonicParsing="false" defaultButton="true" onAction="#registrarUsuario" prefHeight="26.0" prefWidth="342.0" text="Registrarse">
                      <VBox.margin>
                         <Insets bottom="10.0" left="30.0" right="30.0" />
                      </VBox.margin>

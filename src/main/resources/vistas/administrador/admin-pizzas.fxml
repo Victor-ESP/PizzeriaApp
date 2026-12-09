@@ -35,12 +35,12 @@
                   </Button>
                </children>
             </HBox>
-            <TableView prefHeight="246.0" prefWidth="445.0">
+            <TableView fx:id="pizzaTable" prefHeight="246.0" prefWidth="445.0">
               <columns>
-                <TableColumn prefWidth="160.0" resizable="false" text="Nombre" />
-                <TableColumn prefWidth="78.0" text="Precio" />
-                  <TableColumn prefWidth="82.20001220703125" text="Stock" />
-                  <TableColumn prefWidth="125.0" text="Acciones" />
+                <TableColumn fx:id="pizzaName" prefWidth="160.0" resizable="false" text="Nombre" />
+                <TableColumn fx:id="pizzaPrice" prefWidth="78.0" text="Precio" />
+                  <TableColumn fx:id="pizzaStock" prefWidth="82.20001220703125" text="Stock" />
+                  <TableColumn fx:id="pizzaActions" prefWidth="125.0" text="Acciones" />
               </columns>
                <VBox.margin>
                   <Insets left="5.0" right="5.0" />

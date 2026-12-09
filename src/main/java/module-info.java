@@ -6,6 +6,7 @@ module com.example.pizzeriagatuna {
     requires org.kordamp.ikonli.fontawesome5;
     requires static lombok;
     requires java.sql;
+    requires mysql.connector.j;
 
 
     opens pizzeriagatuna to javafx.fxml;
@@ -16,6 +17,4 @@ module com.example.pizzeriagatuna {
     opens pizzeriagatuna.cliente to javafx.fxml;
     exports pizzeriagatuna.comun;
     opens pizzeriagatuna.comun to javafx.fxml;
-    exports;
-    opens to
 }

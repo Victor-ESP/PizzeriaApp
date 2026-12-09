@@ -1,17 +1,14 @@
 package pizzeriagatuna.comun;
 
-import java.sql.Connection;
-import java.sql.PreparedStatement;
-import java.sql.ResultSet;
-import java.sql.SQLException;
+import java.sql.*;
+import java.util.ArrayList;
+import java.util.List;
 
 public class UsuarioDAO {
 
-
     public Usuario buscarPorUsuario(String nombreUsuario) throws SQLException {
 
-        String sql = "SELECT id, nombre, usuario, email, contrasena, tipo, activo " +
-                "FROM usuarios WHERE usuario = ?";
+        String sql = "SELECT * FROM usuarios WHERE usuario = ?";
 
         try (Connection connection = ConexionDB.getConnection();
              PreparedStatement ps = connection.prepareStatement(sql)) {
@@ -29,8 +26,7 @@ public class UsuarioDAO {
     }
 
     public Usuario buscarPorEmail(String email) throws SQLException {
-        String sql = "SELECT id, nombre, usuario, email, contrasena, tipo, activo " +
-                "FROM usuarios WHERE email = ?";
+        String sql = "SELECT * FROM usuarios WHERE email = ?";
 
         try (Connection connection = ConexionDB.getConnection();
              PreparedStatement ps = connection.prepareStatement(sql)) {
@@ -46,12 +42,12 @@ public class UsuarioDAO {
         return null;
     }
 
-    public boolean insertar(Usuario u) throws SQLException {
-        String sql = "INSERT INTO usuario (nombre, usuario, email, contrasena, tipo, activo) " +
+    public static boolean insertar(Usuario u) throws SQLException {
+        String sql = "INSERT INTO usuarios (nombre, usuario, email, password, tipo, activo) " +
                 "VALUES (?, ?, ?, ?, ?, ?)";
 
         try (Connection connection = ConexionDB.getConnection();
-             PreparedStatement ps = connection.prepareStatement(sql)) {
+             PreparedStatement ps = connection.prepareStatement(sql, Statement.RETURN_GENERATED_KEYS)) {
 
             ps.setString(1, u.getNombre());
             ps.setString(2, u.getUsuario());
@@ -76,19 +72,19 @@ public class UsuarioDAO {
         return false;
     }
 
-    public Usuario login(String usuarioOEmail, String contrasena) throws SQLException{
-        String sql = "SELECT id, nombre, usuario, email, contrasena, tipo, activo " +
-                "FROM usuarios WHERE (usuario = ? OR email = ?) AND contrasena = ? AND activo = TRUE";
+    public Usuario login(String usuarioOEmail, String contrasena) throws SQLException {
+        String sql = "SELECT id, nombre, usuario, email, password, tipo, activo " +
+                "FROM usuarios WHERE (usuario = ? OR email = ?) AND password = ? AND activo = TRUE";
 
-        try(Connection connection = ConexionDB.getConnection();
-            PreparedStatement ps = connection.prepareStatement(sql)){
+        try (Connection connection = ConexionDB.getConnection();
+             PreparedStatement ps = connection.prepareStatement(sql)) {
 
             ps.setString(1, usuarioOEmail);
             ps.setString(2, usuarioOEmail);
             ps.setString(3, contrasena);
 
-            try(ResultSet rs = ps.executeQuery()){
-                if(rs.next()){
+            try (ResultSet rs = ps.executeQuery()) {
+                if (rs.next()) {
                     return mapearUsuario(rs);
                 }
             }
@@ -96,6 +92,21 @@ public class UsuarioDAO {
         return null;
     }
 
+    public List<Usuario> listarTodos() throws SQLException {
+        List<Usuario> lista = new ArrayList<>();
+        String sql = "SELECT id, nombre, usuario, email, password, tipo, activo FROM usuarios";
+
+        try (Connection connection = ConexionDB.getConnection();
+             PreparedStatement ps = connection.prepareStatement(sql);
+             ResultSet rs = ps.executeQuery()) {
+
+            while (rs.next()) {
+                lista.add(mapearUsuario(rs));
+            }
+        }
+
+        return lista;
+    }
 
     private Usuario mapearUsuario(ResultSet rs) throws SQLException {
         return new Usuario(
@@ -103,7 +114,7 @@ public class UsuarioDAO {
                 rs.getString("nombre"),
                 rs.getString("usuario"),
                 rs.getString("email"),
-                rs.getString("contrasena"),
+                rs.getString("password"),
                 rs.getString("tipo"),
                 rs.getBoolean("activo")
         );

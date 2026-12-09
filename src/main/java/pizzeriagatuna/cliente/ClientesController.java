@@ -22,7 +22,7 @@ public class ClientesController {
     FontIcon icono = new FontIcon(FontAwesomeSolid.HOME);
     FontIcon iconoSegundo = new FontIcon(FontAwesomeSolid.PIZZA_SLICE);
     FontIcon iconoTercero = new FontIcon(FontAwesomeSolid.USER_FRIENDS);
-    FontIcon iconoCuarto = new FontIcon(FontAwesomeSolid.SHOPPING_CART);
+    FontIcon iconoCuarto = new FontIcon(FontAwesomeSolid.USER_SECRET);
     FontIcon iconoQuinto = new FontIcon(FontAwesomeSolid.SIGN_OUT_ALT);
 
 
@@ -75,7 +75,8 @@ public class ClientesController {
             contenedorContenido.getChildren().clear();
 
             contenedorContenido.getChildren().add(vista);
-        } catch (IOException ignored) {
+        } catch (IOException e) {
+            e.printStackTrace();
         }
 
     }
