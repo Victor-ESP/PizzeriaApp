@@ -45,7 +45,57 @@ public class UsuarioDAO {
         }
         return null;
     }
-    
+
+    public boolean insertar(Usuario u) throws SQLException {
+        String sql = "INSERT INTO usuario (nombre, usuario, email, contrasena, tipo, activo) " +
+                "VALUES (?, ?, ?, ?, ?, ?)";
+
+        try (Connection connection = ConexionDB.getConnection();
+             PreparedStatement ps = connection.prepareStatement(sql)) {
+
+            ps.setString(1, u.getNombre());
+            ps.setString(2, u.getUsuario());
+            ps.setString(3, u.getEmail());
+            ps.setString(4, u.getContrasena());
+            ps.setString(5, u.getTipo());
+            ps.setBoolean(6, u.isActivo());
+
+            int filas = ps.executeUpdate();
+
+            if (filas > 0) {
+                try (ResultSet keys = ps.getGeneratedKeys()) {
+                    if (keys.next()) {
+                        u.setId(keys.getInt(1));
+                    }
+                }
+                return true;
+            }
+
+        }
+
+        return false;
+    }
+
+    public Usuario login(String usuarioOEmail, String contrasena) throws SQLException{
+        String sql = "SELECT id, nombre, usuario, email, contrasena, tipo, activo " +
+                "FROM usuarios WHERE (usuario = ? OR email = ?) AND contrasena = ? AND activo = TRUE";
+
+        try(Connection connection = ConexionDB.getConnection();
+            PreparedStatement ps = connection.prepareStatement(sql)){
+
+            ps.setString(1, usuarioOEmail);
+            ps.setString(2, usuarioOEmail);
+            ps.setString(3, contrasena);
+
+            try(ResultSet rs = ps.executeQuery()){
+                if(rs.next()){
+                    return mapearUsuario(rs);
+                }
+            }
+        }
+        return null;
+    }
+
 
     private Usuario mapearUsuario(ResultSet rs) throws SQLException {
         return new Usuario(
