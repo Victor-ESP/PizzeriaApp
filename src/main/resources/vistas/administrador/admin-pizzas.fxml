@@ -37,10 +37,10 @@
             </HBox>
             <TableView fx:id="pizzaTable" prefHeight="246.0" prefWidth="445.0">
               <columns>
-                <TableColumn fx:id="pizzaName" prefWidth="160.0" resizable="false" text="Nombre" />
-                <TableColumn fx:id="pizzaPrice" prefWidth="78.0" text="Precio" />
-                  <TableColumn fx:id="pizzaStock" prefWidth="82.20001220703125" text="Stock" />
-                  <TableColumn fx:id="pizzaActions" prefWidth="125.0" text="Acciones" />
+                <TableColumn fx:id="pizzaName" prefWidth="131.39998841285706" resizable="false" text="Nombre" />
+                <TableColumn fx:id="pizzaPrice" prefWidth="67.79998779296875" text="Precio" />
+                  <TableColumn fx:id="pizzaStock" prefWidth="68.20004272460938" text="Stock" />
+                  <TableColumn fx:id="pizzaActions" prefWidth="183.5999755859375" text="Acciones" />
               </columns>
                <VBox.margin>
                   <Insets left="5.0" right="5.0" />

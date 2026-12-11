@@ -102,7 +102,7 @@ public class ClientesController {
     @FXML
     private void miPerfil() {
 
-        cargarVista("/vistas/cliente/cliente-perfil-top.fxml");
+        cargarVista("/vistas/cliente/cliente-perfil.fxml");
     }
 
     //Propiedad: onMouseClicked en el StackPane principal

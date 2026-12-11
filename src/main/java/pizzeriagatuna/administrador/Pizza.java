@@ -9,7 +9,13 @@ import lombok.*;
 public class Pizza {
     private String nombre;
     private double precio;
+    private int stock;
     private String descripcion;
     private String rutaProductoImagen;
 
+    public Pizza(String nombre, double precio, int stock) {
+        this.nombre = nombre;
+        this.precio = precio;
+        this.stock = stock;
+    }
 }

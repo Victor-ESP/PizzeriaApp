@@ -23,15 +23,15 @@ public class ClientesCarta {
     public void initialize() {
         // Ejemplo de prueba inicial (luego puedes llamar a mostrarPizzas(listaDesdeBD))
         List<Pizza> pizzas = List.of(
-                new Pizza("Margherita", 9.50,"", "/imagenes/margherita.png"),
-                new Pizza("Pepperoni", 11.00, "", "/imagenes/pepperoni.png"),
-                new Pizza("Cuatro Quesos", 11.50, "", "/imagenes/cuatro-quesos.png"),
-                new Pizza("Margherita", 9.50,"", "/imagenes/margherita.png"),
-                new Pizza("Pepperoni", 11.00, "", "/imagenes/pepperoni.png"),
-                new Pizza("Cuatro Quesos", 11.50, "", "/imagenes/cuatro-quesos.png"),
-                new Pizza("Margherita", 9.50,"", "/imagenes/margherita.png"),
-                new Pizza("Pepperoni", 11.00, "", "/imagenes/pepperoni.png"),
-                new Pizza("Cuatro Quesos", 11.50, "", "/imagenes/cuatro-quesos.png")
+                new Pizza("Margherita", 9.50, 50,"", "/imagenes/margherita.png"),
+                new Pizza("Pepperoni", 11.00, 50,"", "/imagenes/pepperoni.png"),
+                new Pizza("Cuatro Quesos", 11.50, 50,"", "/imagenes/cuatro-quesos.png"),
+                new Pizza("Margherita", 9.50,50,"", "/imagenes/margherita.png"),
+                new Pizza("Pepperoni", 11.00, 50,"", "/imagenes/pepperoni.png"),
+                new Pizza("Cuatro Quesos", 11.50, 50,"", "/imagenes/cuatro-quesos.png"),
+                new Pizza("Margherita", 9.50,50,"", "/imagenes/margherita.png"),
+                new Pizza("Pepperoni", 11.00, 50,"", "/imagenes/pepperoni.png"),
+                new Pizza("Cuatro Quesos", 11.50, 50,"", "/imagenes/cuatro-quesos.png")
         );
         mostrarPizzas(pizzas);
     }
