@@ -52,6 +52,14 @@ public class AdminPizzasController {
         //este metodo manda actualizar la tabla, tanto ahora como todas las veces que se cambie la opcion del ComboBox
         actualizarTabla();
 
+        pizzaTable.setEditable(false);
+
+        for (TableColumn<Pizza, ?> columna : pizzaTable.getColumns()) {
+            columna.setResizable(false);
+            columna.setSortable(false);
+            columna.setReorderable(false);
+        }
+
 
     }
 
