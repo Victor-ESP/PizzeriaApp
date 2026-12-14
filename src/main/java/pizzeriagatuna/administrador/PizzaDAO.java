@@ -2,6 +2,7 @@ package pizzeriagatuna.administrador;
 
 
 import pizzeriagatuna.comun.ConexionDB;
+import pizzeriagatuna.comun.Usuario;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
@@ -35,4 +36,21 @@ public class PizzaDAO {
         );
     }
 
+    public Pizza buscarPorNombre(String nombre) throws SQLException {
+        String sql = "SELECT * FROM pizzas WHERE nombre = ?";
+
+
+        try (Connection connection = ConexionDB.getConnection();
+             PreparedStatement ps = connection.prepareStatement(sql)) {
+
+            ps.setString(1, nombre);
+
+            try (ResultSet rs = ps.executeQuery()) {
+                if (rs.next()) {
+                    return mapearPizza(rs);
+                }
+            }
+        }
+        return null;
+    }
 }

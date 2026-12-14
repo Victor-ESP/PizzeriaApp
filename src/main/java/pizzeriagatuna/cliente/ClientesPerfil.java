@@ -30,7 +30,6 @@ public class ClientesPerfil {
 
     Alert alert = new Alert(Alert.AlertType.INFORMATION);
 
-
     public void initialize() throws SQLException {
         Usuario usuario = usuarioDAO.buscarPorUsuario(userName);
         txtNombre.setText(usuario.getNombre());
@@ -38,7 +37,6 @@ public class ClientesPerfil {
         txtContrasena.setText(usuario.getContrasena());
         txtEmail.setText(usuario.getEmail());
     }
-
 
     public void volver(ActionEvent actionEvent) {
         try {

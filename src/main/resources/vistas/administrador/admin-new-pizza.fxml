@@ -13,7 +13,7 @@
                   <Insets right="10.0" />
                </HBox.margin>
             </Label>
-            <TextField>
+            <TextField fx:id="txtPizzaName">
                <HBox.margin>
                   <Insets left="29.0" />
                </HBox.margin></TextField>
@@ -29,7 +29,7 @@
                   <Insets right="10.0" />
                </HBox.margin>
             </Label>
-            <TextField>
+            <TextField fx:id="txtPizzaDescription">
                <HBox.margin>
                   <Insets left="1.0" />
                </HBox.margin></TextField>
@@ -45,10 +45,11 @@
                   <Insets right="10.0" top="10.0" />
                </HBox.margin>
             </Label>
-            <TextField>
+            <Spinner fx:id="spinnerPrecio">
                <HBox.margin>
-                  <Insets left="46.0" />
-               </HBox.margin></TextField>
+                  <Insets left="47.0" />
+               </HBox.margin>
+            </Spinner>
          </children>
          <VBox.margin>
             <Insets left="50.0" right="46.0" top="10.0" />
@@ -60,6 +61,11 @@
                <VBox.margin>
                   <Insets left="-11.0" />
                </VBox.margin></Button>
+            <Button mnemonicParsing="false" onAction="#subirPizza" styleClass="button-secundario" text="Guardar Pizza">
+               <VBox.margin>
+                  <Insets left="-13.0" top="10.0" />
+               </VBox.margin>
+            </Button>
          </children>
          <VBox.margin>
             <Insets left="158.0" right="143.0" top="10.0" />

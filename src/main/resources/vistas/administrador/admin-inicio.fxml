@@ -5,13 +5,13 @@
 <?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 
-<VBox prefHeight="362.0" prefWidth="455.0" stylesheets="@../../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+<VBox fx:controller="pizzeriagatuna.administrador.AdministradorController" prefHeight="362.0" prefWidth="455.0" stylesheets="@../../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
     <children>
         <HBox prefHeight="82.0" prefWidth="451.0">
             <children>
                 <VBox prefHeight="79.0" prefWidth="280.0">
                     <children>
-                        <Label text="Bienvenido, propietario">
+                        <Label fx:id="labelUsuario" text="Bienvenido, propietario">
                             <VBox.margin>
                                 <Insets left="16.0" top="34.0" />
                             </VBox.margin>

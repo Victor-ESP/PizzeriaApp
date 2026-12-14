@@ -6,6 +6,7 @@ import javafx.scene.Node;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.scene.control.Button;
+import javafx.scene.control.Label;
 import javafx.scene.input.MouseEvent;
 import javafx.scene.layout.StackPane;
 import javafx.scene.layout.VBox;
@@ -13,10 +14,12 @@ import javafx.scene.paint.Color;
 import javafx.stage.Stage;
 import org.kordamp.ikonli.fontawesome5.FontAwesomeSolid;
 import org.kordamp.ikonli.javafx.FontIcon;
+import pizzeriagatuna.comun.HelloController;
 
 import java.io.IOException;
 
 public class ClientesController {
+
     @FXML
     private VBox drawer = new VBox();
     FontIcon icono = new FontIcon(FontAwesomeSolid.HOME);
@@ -25,6 +28,9 @@ public class ClientesController {
     FontIcon iconoCuarto = new FontIcon(FontAwesomeSolid.USER_SECRET);
     FontIcon iconoQuinto = new FontIcon(FontAwesomeSolid.SIGN_OUT_ALT);
 
+    @FXML
+    public Label labelUsuario;
+    public static String userName = HelloController.userName;
 
     @FXML
     Button inicio, segundo, tercero, cuarto, quinto;
@@ -55,6 +61,9 @@ public class ClientesController {
         tercero.setGraphic(iconoTercero);
         cuarto.setGraphic(iconoCuarto);
         quinto.setGraphic(iconoQuinto);
+
+        labelUsuario.setText("Bienvenido, " + userName);
+
     }
 
     @FXML

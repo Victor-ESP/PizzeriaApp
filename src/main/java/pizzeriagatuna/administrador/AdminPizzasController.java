@@ -60,7 +60,6 @@ public class AdminPizzasController {
             columna.setReorderable(false);
         }
 
-
     }
 
     private void configurarColumnaAcciones() {

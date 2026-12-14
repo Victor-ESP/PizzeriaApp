@@ -35,7 +35,7 @@
                            <children>
                               <VBox prefHeight="50.0" prefWidth="280.0">
                                  <children>
-                                    <Label text="Bienvenido, propietario">
+                                    <Label fx:id="labelUsuario" text="Bienvenido, propietario">
                                        <VBox.margin>
                                           <Insets left="16.0" top="34.0" />
                                        </VBox.margin>
