@@ -18,4 +18,5 @@ public class Pizza {
         this.precio = precio;
         this.stock = stock;
     }
+
 }

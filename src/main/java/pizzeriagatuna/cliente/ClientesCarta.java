@@ -7,8 +7,10 @@ import javafx.scene.Parent;
 import javafx.scene.layout.AnchorPane;
 import javafx.scene.layout.TilePane;
 import pizzeriagatuna.administrador.Pizza;
+import pizzeriagatuna.administrador.PizzaDAO;
 
 import java.io.IOException;
+import java.sql.SQLException;
 import java.util.List;
 import java.util.Objects;
 
@@ -19,20 +21,12 @@ public class ClientesCarta {
     @FXML
     private AnchorPane anchorPane;
 
+    PizzaDAO pizzaDAO = new PizzaDAO();
+
     @FXML
-    public void initialize() {
+    public void initialize() throws SQLException {
         // Ejemplo de prueba inicial (luego puedes llamar a mostrarPizzas(listaDesdeBD))
-        List<Pizza> pizzas = List.of(
-                new Pizza("Margherita", 9.50, 50,"", "/imagenes/margherita.png"),
-                new Pizza("Pepperoni", 11.00, 50,"", "/imagenes/pepperoni.png"),
-                new Pizza("Cuatro Quesos", 11.50, 50,"", "/imagenes/cuatro-quesos.png"),
-                new Pizza("Margherita", 9.50,50,"", "/imagenes/margherita.png"),
-                new Pizza("Pepperoni", 11.00, 50,"", "/imagenes/pepperoni.png"),
-                new Pizza("Cuatro Quesos", 11.50, 50,"", "/imagenes/cuatro-quesos.png"),
-                new Pizza("Margherita", 9.50,50,"", "/imagenes/margherita.png"),
-                new Pizza("Pepperoni", 11.00, 50,"", "/imagenes/pepperoni.png"),
-                new Pizza("Cuatro Quesos", 11.50, 50,"", "/imagenes/cuatro-quesos.png")
-        );
+        List<Pizza> pizzas = pizzaDAO.mostrar();
         mostrarPizzas(pizzas);
     }
 

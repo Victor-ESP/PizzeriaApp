@@ -4,13 +4,36 @@ package pizzeriagatuna.administrador;
 import pizzeriagatuna.comun.ConexionDB;
 import pizzeriagatuna.comun.Usuario;
 
-import java.sql.Connection;
-import java.sql.PreparedStatement;
-import java.sql.ResultSet;
-import java.sql.SQLException;
+import java.sql.*;
 import java.util.ArrayList;
 
 public class PizzaDAO {
+
+
+    public boolean subirPizza(Pizza pizza) throws SQLException {
+        String sql = "INSERT INTO pizzas (nombre, descripcion, precio, stock, imagen, activa) " +
+                "VALUES (?, ?, ?, 50, ?, true)";
+
+        try (Connection connection = ConexionDB.getConnection();
+             PreparedStatement ps = connection.prepareStatement(sql, Statement.RETURN_GENERATED_KEYS)) {
+
+            ps.setString(1, pizza.getNombre());
+            ps.setString(2, pizza.getDescripcion());
+            ps.setDouble(3, pizza.getPrecio());
+            ps.setString(4, pizza.getRutaProductoImagen());
+
+            int filas = ps.executeUpdate();
+
+            if (filas > 0) {
+                return true;
+            }
+
+        }
+
+        return false;
+    }
+
+
 
     public ArrayList<Pizza> mostrar() throws SQLException{
         String sql = "SELECT nombre, precio, stock FROM pizzas";

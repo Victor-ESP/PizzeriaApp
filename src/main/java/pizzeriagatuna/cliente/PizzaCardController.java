@@ -8,6 +8,7 @@ import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
 import pizzeriagatuna.administrador.Pizza;
 
+import java.io.File;
 import java.io.InputStream;
 
 public class PizzaCardController {
@@ -26,13 +27,27 @@ public class PizzaCardController {
 
         String rutaImg = pizza.getRutaProductoImagen();
         if (rutaImg != null && !rutaImg.isBlank()) {
-            try (InputStream is = getClass().getResourceAsStream(rutaImg)) {
-                if (is != null) {
-                    imgPizza.setImage(new Image(is));
+            try {
+                File archivo = new File(rutaImg);
+                if (archivo.exists()) {
+                    // Imagen guardada en el disco (ej. desde FileChooser)
+                    imgPizza.setImage(new Image(archivo.toURI().toString()));
+                } else {
+                    // Por si es una ruta de recurso interno (ej. "/imagenes/pizza.png")
+                    try (InputStream is = getClass().getResourceAsStream(rutaImg)) {
+                        if (is != null) {
+                            imgPizza.setImage(new Image(is));
+                        } else {
+                            imgPizza.setImage(null);
+                        }
+                    }
                 }
             } catch (Exception e) {
                 e.printStackTrace();
+                imgPizza.setImage(null);
             }
+        } else {
+            imgPizza.setImage(null);
         }
     }
 
