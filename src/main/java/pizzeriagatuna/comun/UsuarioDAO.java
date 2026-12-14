@@ -4,6 +4,7 @@ import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
 
+
 public class UsuarioDAO {
 
     public Usuario buscarPorUsuario(String nombreUsuario) throws SQLException {
@@ -42,6 +43,29 @@ public class UsuarioDAO {
         return null;
     }
 
+    public static boolean modificar(Usuario u, Usuario usuario2) throws SQLException {
+        String sql = "UPDATE usuarios SET nombre = ?, usuario = ?, email = ?, password = ? WHERE id = ?";
+
+
+        try (Connection connection = ConexionDB.getConnection();
+             PreparedStatement ps = connection.prepareStatement(sql, Statement.RETURN_GENERATED_KEYS)) {
+
+            ps.setString(1, u.getNombre());
+            ps.setString(2, u.getUsuario());
+            ps.setString(3, u.getEmail());
+            ps.setString(4, u.getContrasena());
+            ps.setInt(5, usuario2.getId());
+
+            int filas = ps.executeUpdate();
+
+            if (filas > 0) {
+                return true;
+            }
+
+        }
+
+        return false;
+    }
     public static boolean insertar(Usuario u) throws SQLException {
         String sql = "INSERT INTO usuarios (nombre, usuario, email, password, tipo, activo) " +
                 "VALUES (?, ?, ?, ?, ?, ?)";

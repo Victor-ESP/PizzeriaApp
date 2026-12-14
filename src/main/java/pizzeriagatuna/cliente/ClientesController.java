@@ -127,22 +127,4 @@ public class ClientesController {
         stage.show();
     }
 
-
-    @FXML
-    public void perfil() {
-
-        try {
-            FXMLLoader loader = new FXMLLoader(getClass().getResource("/vistas/comun/ajustes-perfil.fxml"));
-            Parent vista = loader.load();
-
-            contenedorContenido.getChildren().clear();
-
-            contenedorContenido.getChildren().add(vista);
-        } catch (IOException e) {
-            e.printStackTrace();
-        }
-
-    }
-
-
 }

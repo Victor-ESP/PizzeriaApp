@@ -12,11 +12,6 @@
                 <HBox prefHeight="27.0" prefWidth="600.0" styleClass="header-titulo" BorderPane.alignment="CENTER">
                     <children>
                         <Button mnemonicParsing="false" onAction="#mostrarDrawer" prefHeight="36.0" prefWidth="103.0" styleClass="button-secundario" text="☰ Menú" />
-                        <Button mnemonicParsing="false" onAction="#perfil" styleClass="button-secundario" text="Ajustes">
-                            <HBox.margin>
-                                <Insets left="410.0" />
-                            </HBox.margin>
-                        </Button>
                     </children>
                 </HBox>
             </top>

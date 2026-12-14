@@ -14,7 +14,7 @@
                   <HBox prefHeight="37.0" prefWidth="383.0">
                      <children>
                         <Label text="Nombre y apellidos:" />
-                        <TextField>
+                        <TextField fx:id="txtNombre">
                            <HBox.margin>
                               <Insets left="24.0" />
                            </HBox.margin>
@@ -25,14 +25,14 @@
                      </VBox.margin>
                   </HBox>
                   <HBox prefHeight="36.0" prefWidth="383.0">
-                       <children>
-                           <Label text="Nombre de usuario:" />
-                           <TextField>
+                     <children>
+                        <Label text="Nombre de usuario:" />
+                        <TextField fx:id="txtUsuario">
                            <HBox.margin>
                               <Insets left="26.0" />
                            </HBox.margin>
                         </TextField>
-                       </children>
+                     </children>
                      <VBox.margin>
                         <Insets bottom="10.0" />
                      </VBox.margin>
@@ -40,7 +40,7 @@
                   <HBox prefHeight="36.0" prefWidth="363.0">
                      <children>
                         <Label text="Correo electrónico:" />
-                        <TextField>
+                        <TextField fx:id="txtEmail">
                            <HBox.margin>
                               <Insets left="33.0" />
                            </HBox.margin>
@@ -53,11 +53,11 @@
                   <HBox prefHeight="50.0" prefWidth="363.0">
                      <children>
                         <Label text="Contraseña:" />
-                        <TextField>
+                        <PasswordField fx:id="txtContrasena">
                            <HBox.margin>
-                              <Insets left="93.0" />
+                              <Insets left="94.0" />
                            </HBox.margin>
-                        </TextField>
+                        </PasswordField>
                      </children>
                      <VBox.margin>
                         <Insets bottom="10.0" />
@@ -68,7 +68,7 @@
                         <Insets left="10.0" />
                      </VBox.margin>
                      <children>
-                        <Button mnemonicParsing="false" prefHeight="36.0" prefWidth="266.0" text="Guardar datos nuevos">
+                        <Button mnemonicParsing="false" onAction="#actualizarUsuario" prefHeight="36.0" prefWidth="266.0" text="Guardar datos nuevos">
                            <HBox.margin>
                               <Insets right="10.0" />
                            </HBox.margin>

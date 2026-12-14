@@ -26,4 +26,5 @@ public class Usuario {
         this.tipo = tipo;
         this.activo = activo;
     }
+
 }

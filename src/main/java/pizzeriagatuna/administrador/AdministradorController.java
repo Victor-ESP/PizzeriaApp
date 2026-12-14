@@ -137,7 +137,7 @@ public class AdministradorController {
     @FXML
     public void perfil(ActionEvent actionEvent) throws IOException {
         try {
-            FXMLLoader loader = new FXMLLoader(getClass().getResource("/vistas/comun/ajustes-perfil.fxml"));
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("/vistas/administrador/ajustes-perfil.fxml"));
             Parent vista = loader.load();
 
             contenedorContenido.getChildren().clear();

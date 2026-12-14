@@ -17,6 +17,8 @@ public class HelloController {
     @FXML
     private TextField usuario, contrasena;
 
+    public static String userName = "";
+
     UsuarioDAO usuarioDAO = new UsuarioDAO();
 
     Alert alert = new Alert(Alert.AlertType.INFORMATION);
@@ -59,8 +61,11 @@ public class HelloController {
 
             return;
         };
+        user = usuarioDAO.login(usuarioOEmail, password);
+        //Guardo el usuario aquí para usarlo más adelante
+        userName = user.getUsuario();
 
-        if((user = usuarioDAO.login(usuarioOEmail, password)) == null){
+        if(user == null){
 
             alert.setTitle("Error");
             alert.setContentText("Usuario o contraseña incorrectos");
@@ -70,6 +75,9 @@ public class HelloController {
         };
 
         if(user.getTipo().equals("propietario")) {
+
+
+
             //aquí se especifica el xml que se va a abrir
             FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/vistas/administrador/administrador-view.fxml"));
             //creamos la escena y le damos un tamaño
@@ -81,6 +89,7 @@ public class HelloController {
             stage.show();
         }
         if(user.getTipo().equals("cliente")) {
+
             //aquí se especifica el xml que se va a abrir
             FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/vistas/cliente/cliente-view.fxml"));
             //creamos la escena y le damos un tamaño
