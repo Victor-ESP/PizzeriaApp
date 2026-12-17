@@ -66,6 +66,7 @@ public class UsuarioDAO {
 
         return false;
     }
+
     public static boolean insertar(Usuario u) throws SQLException {
         String sql = "INSERT INTO usuarios (nombre, usuario, email, password, tipo, activo) " +
                 "VALUES (?, ?, ?, ?, ?, ?)";
@@ -142,5 +143,21 @@ public class UsuarioDAO {
                 rs.getString("tipo"),
                 rs.getBoolean("activo")
         );
+    }
+
+    public String getTotalClientes() throws SQLException {
+        List<Usuario> lista = new ArrayList<>();
+        String sql = "SELECT COUNT(id) FROM usuarios WHERE tipo != 'Propietario'";
+
+        try (Connection connection = ConexionDB.getConnection();
+             PreparedStatement ps = connection.prepareStatement(sql);
+             ResultSet rs = ps.executeQuery()) {
+
+            if (rs.next()) {
+                return rs.getString(1);
+            }
+
+        }
+        return null;
     }
 }

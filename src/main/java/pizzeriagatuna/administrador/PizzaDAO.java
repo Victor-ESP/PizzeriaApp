@@ -2,7 +2,6 @@ package pizzeriagatuna.administrador;
 
 
 import pizzeriagatuna.comun.ConexionDB;
-import pizzeriagatuna.comun.Usuario;
 
 import java.sql.*;
 import java.util.ArrayList;
@@ -36,7 +35,7 @@ public class PizzaDAO {
 
 
     public ArrayList<Pizza> mostrar() throws SQLException{
-        String sql = "SELECT nombre, precio, stock FROM pizzas";
+        String sql = "SELECT nombre, precio, stock, imagen FROM pizzas";
         ArrayList<Pizza> lista = new ArrayList<>();
 
         try(Connection connection = ConexionDB.getConnection();
@@ -55,7 +54,8 @@ public class PizzaDAO {
         return new Pizza(
                 rs.getString("nombre"),
                 rs.getDouble("precio"),
-                rs.getInt("stock")
+                rs.getInt("stock"),
+                rs.getString("imagen")
         );
     }
 
@@ -76,4 +76,21 @@ public class PizzaDAO {
         }
         return null;
     }
+
+    public String getPizzasListadas() throws SQLException{
+        String sql = "SELECT COUNT(id) FROM pizzas";
+
+
+        try (Connection connection = ConexionDB.getConnection();
+             PreparedStatement ps = connection.prepareStatement(sql)) {
+
+            try (ResultSet rs = ps.executeQuery()) {
+                if (rs.next()) {
+                    return rs.getString(1);
+                }
+            }
+        }
+        return null;
+    }
+
 }

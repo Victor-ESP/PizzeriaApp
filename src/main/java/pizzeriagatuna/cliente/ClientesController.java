@@ -29,10 +29,6 @@ public class ClientesController {
     FontIcon iconoQuinto = new FontIcon(FontAwesomeSolid.SIGN_OUT_ALT);
 
     @FXML
-    public Label labelUsuario;
-    public static String userName = HelloController.userName;
-
-    @FXML
     Button inicio, segundo, tercero, cuarto, quinto;
 
     @FXML
@@ -62,7 +58,7 @@ public class ClientesController {
         cuarto.setGraphic(iconoCuarto);
         quinto.setGraphic(iconoQuinto);
 
-        labelUsuario.setText("Bienvenido, " + userName);
+        cargarVista("/vistas/cliente/cliente-inicio.fxml");
 
     }
 

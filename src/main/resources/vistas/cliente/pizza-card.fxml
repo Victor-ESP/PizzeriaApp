@@ -11,7 +11,7 @@
         <Insets bottom="9.0" left="9.0" right="9.0" top="9.0" />
     </padding>
 
-    <ImageView fx:id="imgPizza" fitHeight="123.0" fitWidth="105.0" preserveRatio="false" styleClass="pizza-card-imagen" />
+    <ImageView fx:id="imgPizza" fitHeight="115.0" fitWidth="115.0" preserveRatio="false" styleClass="pizza-card-imagen" />
 
     <Label fx:id="lblNombre" maxWidth="Infinity" styleClass="pizza-card-nombre" text="Margherita" wrapText="true" />
 

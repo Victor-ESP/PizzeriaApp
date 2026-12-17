@@ -30,7 +30,7 @@ public class PizzaCardController {
             try {
                 File archivo = new File(rutaImg);
                 if (archivo.exists()) {
-                    // Imagen guardada en el disco (ej. desde FileChooser)
+                    // Imagen guardada en el disco
                     imgPizza.setImage(new Image(archivo.toURI().toString()));
                 } else {
                     // Por si es una ruta de recurso interno (ej. "/imagenes/pizza.png")

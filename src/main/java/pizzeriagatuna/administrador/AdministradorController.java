@@ -21,7 +21,7 @@ import java.io.IOException;
 
 public class AdministradorController {
 
-    public static String userName = HelloController.userName;
+
 
     @FXML
     private VBox drawer = new VBox();
@@ -36,16 +36,13 @@ public class AdministradorController {
     @FXML
     Button inicio, segundo, tercero, cuarto, quinto, sexto;
 
-    @FXML
-    Label labelUsuario;
+
 
     @FXML
     private StackPane contenedorContenido;
 
     @FXML
     public void initialize() {
-
-        labelUsuario.setText("Bienvenido, " + userName);
 
         icono.setIconSize(18);
         icono.setIconColor(Color.WHITE);
@@ -72,6 +69,7 @@ public class AdministradorController {
         quinto.setGraphic(iconoQuinto);
         sexto.setGraphic(iconoSexto);
 
+        cargarVista("/vistas/administrador/admin-inicio.fxml");
 
 
     }
